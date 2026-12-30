@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Contact">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0E4F63"/>
+    </linearGradient>
+    <pattern id="fdots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E2E8F0" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="132" rx="20" fill="url(#fbg)"/>
+  <rect width="1200" height="132" rx="20" fill="url(#fdots)"/>
+  <text x="600" y="50" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#F8FAFC">一起做点有意思的事</text>
+  <text x="600" y="81" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="15.5" font-weight="600" fill="#67E8F9">lizhenhui@stu.xupt.edu.cn</text>
+  <text x="600" y="108" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" fill="#C7D2FE">欢迎实习机会、内推与开源交流 · Let's build something together</text>
+</svg>
